@@ -118,10 +118,17 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: EmbarkStudios/cargo-deny-action@bb119f768ea239e765aeaef5769558d4f21213aa # v2.1.5
+      # cargo-deny runs on the host instead of through the Docker-based
+      # EmbarkStudios/cargo-deny-action: its musl container cannot install
+      # the `stable` channel that rust-toolchain.toml pins once a new stable
+      # ships (rustup >= 1.28 no longer auto-installs toolchains).
+      - uses: dtolnay/rust-toolchain@6bed0761d98439e5a578e2877258200ad565ba87 # stable @ 2026-09-03
         with:
-          command: check advisories
-          arguments: --all-features
+          toolchain: stable
+      - uses: taiki-e/install-action@073e1fd0bc889c9aee68dbaaa927cde1b5653a83 # v2.90.11
+        with:
+          tool: cargo-deny@0.20.2
+      - run: cargo deny --all-features check advisories
 
   codeql:
     name: CodeQL
