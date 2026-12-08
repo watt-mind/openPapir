@@ -57,7 +57,7 @@ request.
 | `serde` | 1.0.229 | MIT OR Apache-2.0 |
 | `serde_core` | 1.0.229 | MIT OR Apache-2.0 |
 | `serde_derive` | 1.0.229 | MIT OR Apache-2.0 |
-| `serde_json` | 1.0.154 | MIT OR Apache-2.0 |
+| `serde_json` | 1.0.157 | MIT OR Apache-2.0 |
 | `sha2` | 0.10.9 | MIT OR Apache-2.0 |
 | `strsim` | 0.11.1 | MIT |
 | `syn` | 3.0.5 | MIT OR Apache-2.0 |
