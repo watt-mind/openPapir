@@ -31,10 +31,10 @@ request.
 | `anstyle-wincon` | 3.0.11 | MIT OR Apache-2.0 |
 | `block-buffer` | 0.10.4 | MIT OR Apache-2.0 |
 | `cfg-if` | 1.0.4 | MIT OR Apache-2.0 |
-| `clap` | 4.6.7 | MIT OR Apache-2.0 |
-| `clap_builder` | 4.6.7 | MIT OR Apache-2.0 |
-| `clap_complete` | 4.6.11 | MIT OR Apache-2.0 |
-| `clap_derive` | 4.6.7 | MIT OR Apache-2.0 |
+| `clap` | 4.6.10 | MIT OR Apache-2.0 |
+| `clap_builder` | 4.6.10 | MIT OR Apache-2.0 |
+| `clap_complete` | 4.6.12 | MIT OR Apache-2.0 |
+| `clap_derive` | 4.6.9 | MIT OR Apache-2.0 |
 | `clap_lex` | 1.1.0 | MIT OR Apache-2.0 |
 | `clap_mangen` | 0.2.33 | MIT OR Apache-2.0 |
 | `colorchoice` | 1.0.5 | MIT OR Apache-2.0 |
@@ -42,7 +42,7 @@ request.
 | `crypto-common` | 0.1.7 | MIT OR Apache-2.0 |
 | `digest` | 0.10.7 | MIT OR Apache-2.0 |
 | `generic-array` | 0.14.7 | MIT |
-| `getrandom` | 0.4.3 | MIT OR Apache-2.0 |
+| `getrandom` | 0.4.4 | MIT OR Apache-2.0 |
 | `heck` | 0.5.0 | MIT OR Apache-2.0 |
 | `is_terminal_polyfill` | 1.70.2 | MIT OR Apache-2.0 |
 | `itoa` | 1.0.18 | MIT OR Apache-2.0 |
@@ -51,16 +51,16 @@ request.
 | `once_cell_polyfill` | 1.70.2 | MIT OR Apache-2.0 |
 | `proc-macro2` | 1.0.107 | MIT OR Apache-2.0 |
 | `quote` | 1.0.47 | MIT OR Apache-2.0 |
-| `r-efi` | 6.0.0 | MIT OR Apache-2.0 OR LGPL-2.1-or-later |
+| `r-efi` | 7.2.0 | MIT OR Apache-2.0 OR LGPL-2.1-or-later |
 | `rand_core` | 0.10.1 | MIT OR Apache-2.0 |
 | `roff` | 1.1.1 | MIT OR Apache-2.0 |
-| `serde` | 1.0.229 | MIT OR Apache-2.0 |
-| `serde_core` | 1.0.229 | MIT OR Apache-2.0 |
-| `serde_derive` | 1.0.229 | MIT OR Apache-2.0 |
-| `serde_json` | 1.0.154 | MIT OR Apache-2.0 |
+| `serde` | 1.0.230 | MIT OR Apache-2.0 |
+| `serde_core` | 1.0.230 | MIT OR Apache-2.0 |
+| `serde_derive` | 1.0.230 | MIT OR Apache-2.0 |
+| `serde_json` | 1.0.157 | MIT OR Apache-2.0 |
 | `sha2` | 0.10.9 | MIT OR Apache-2.0 |
 | `strsim` | 0.11.1 | MIT |
-| `syn` | 3.0.5 | MIT OR Apache-2.0 |
+| `syn` | 3.0.10 | MIT OR Apache-2.0 |
 | `typenum` | 1.20.1 | MIT OR Apache-2.0 |
 | `unicode-ident` | 1.0.24 | (MIT OR Apache-2.0) AND Unicode-3.0 |
 | `utf8parse` | 0.2.2 | Apache-2.0 OR MIT |
