@@ -36,7 +36,7 @@ request.
 | `clap_complete` | 4.6.12 | MIT OR Apache-2.0 |
 | `clap_derive` | 4.6.9 | MIT OR Apache-2.0 |
 | `clap_lex` | 1.1.0 | MIT OR Apache-2.0 |
-| `clap_mangen` | 0.2.33 | MIT OR Apache-2.0 |
+| `clap_mangen` | 0.3.4 | MIT OR Apache-2.0 |
 | `colorchoice` | 1.0.5 | MIT OR Apache-2.0 |
 | `cpufeatures` | 0.2.17 | MIT OR Apache-2.0 |
 | `crypto-common` | 0.1.7 | MIT OR Apache-2.0 |
