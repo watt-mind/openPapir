@@ -371,7 +371,7 @@ fn stamp(root: &Path) -> Option<Stamp> {
         digest.update([0]);
     }
     Some(Stamp {
-        entry_digest: format!("{:x}", digest.finalize()),
+        entry_digest: crate::ident::hex(&digest.finalize()),
         entry_count: names.len() as u64,
         newest_modified_nanos,
     })
