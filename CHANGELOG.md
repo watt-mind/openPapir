@@ -944,6 +944,11 @@ envelope.
   one for `associated`, and none for `unassociated`. The design previously
   said "several" for both `candidate` and `contradictory`. No rule changed
   (#14).
+- The `openpapir manpage` SYNOPSIS for every command now lists the required
+  options after the optional ones, `openpapir archive check [--json] [-h|--help]
+  [-V|--version] <--archive>` for one, because the page generator
+  (`clap_mangen`) moved from 0.2.33 to 0.3.4. No option, description, or
+  other section of the page changed (#140).
 
 ### Fixed
 
