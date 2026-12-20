@@ -559,4 +559,25 @@ mod tests {
         }
         assert_eq!(folded, scanned_import_events(root.path()));
     }
+
+    #[test]
+    fn the_stamp_digest_is_the_lowercase_sha256_of_the_sorted_separated_names() {
+        let root = tempfile::tempdir().unwrap();
+        let imports = root.path().join(IMPORTS_DIR);
+        fs::create_dir_all(&imports).unwrap();
+        assert_eq!(
+            stamp(root.path())
+                .expect("an empty directory stamps")
+                .entry_digest,
+            "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "no entries digest the empty input"
+        );
+        fs::write(imports.join("b"), b"").unwrap();
+        fs::write(imports.join("a"), b"").unwrap();
+        // SHA-256 of "a\0b\0": names sorted, each followed by a zero byte.
+        assert_eq!(
+            stamp(root.path()).expect("two entries stamp").entry_digest,
+            "8fb20ef63ced4145fc2e983ffe597d1dcff39154c3bf21f0fa9dde6a0c50fdc9"
+        );
+    }
 }
