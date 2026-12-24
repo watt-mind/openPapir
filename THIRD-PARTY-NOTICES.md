@@ -47,7 +47,7 @@ request.
 | `hybrid-array` | 0.4.16 | MIT OR Apache-2.0 |
 | `is_terminal_polyfill` | 1.70.2 | MIT OR Apache-2.0 |
 | `itoa` | 1.0.18 | MIT OR Apache-2.0 |
-| `libc` | 0.2.191 | MIT OR Apache-2.0 |
+| `libc` | 0.2.192 | MIT OR Apache-2.0 |
 | `memchr` | 2.8.3 | Unlicense OR MIT |
 | `once_cell_polyfill` | 1.70.2 | MIT OR Apache-2.0 |
 | `proc-macro2` | 1.0.107 | MIT OR Apache-2.0 |
